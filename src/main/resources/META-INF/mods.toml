@@ -1,10 +1,10 @@
 modLoader="javafml"
-loaderVersion="[62,)"
+loaderVersion="[66,)"
 license="MIT License"
 
 [[mods]]
 modId="cratedelight"
-version="26.07.01-26.2-forge"
+version="26.12.22-26.3-forge"
 displayName="Crate Delight"
 authors="Axperty"
 description='''A mod that adds more crates and bags to the game.'''
@@ -13,13 +13,13 @@ logoFile="assets/cratedelight/logo.png"
 [[dependencies.cratedelight]]
 modId="forge"
 mandatory=true
-versionRange="[62,)"
+versionRange="[66,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.cratedelight]]
 modId="minecraft"
 mandatory=true
-versionRange="[26.1,26.2,)"
+versionRange="[26.3,26.5,)"
 ordering="NONE"
 side="BOTH"
