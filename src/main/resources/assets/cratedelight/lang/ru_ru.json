@@ -47,5 +47,13 @@
   "block.cratedelight.pumpkin_slice_crate": "Ящик с ломтиками тыквы",
   "block.cratedelight.bread_bag": "Мешок с хлебом",
 
+  "block.cratedelight.pufferfish_crate": "Ящик с иглобрюхом",
+  "block.cratedelight.tropical_fish_crate": "Ящик с тропической рыбой",
+  "block.cratedelight.leaf_litter_bag": "Мешок с сухими листьями",
+  "block.cratedelight.wheat_seeds_bag": "Мешок с семенами пшеницы",
+  "block.cratedelight.pumpkin_seeds_bag": "Мешок с семенами тыквы",
+  "block.cratedelight.melon_seeds_bag": "Мешок с семенами арбуза",
+  "block.cratedelight.beetroot_seeds_bag": "Мешок с семенами свёклы",
+
   "itemGroup.cratedelight": "Ящичные Изыски"
 }
