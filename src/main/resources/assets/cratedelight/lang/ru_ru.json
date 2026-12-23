@@ -35,6 +35,10 @@
   "item.cratedelight.kiwi_egg_crate": "Ящик с яйцами киви",
   "item.cratedelight.kiwifruit_crate": "Ящик с киви",
 
+  "item.cratedelight.carrot_crate": "Ящик с морковью",
+  "item.cratedelight.potato_crate": "Ящик с картофелем",
+  "item.cratedelight.beetroot_crate": "Ящик со свёклой",
+
   "item.cratedelight.cookie_bag": "Мешок с печеньем",
 
   "item.cratedelight.poisonous_potato_crate": "Ящик с ядовитым картофелем",
@@ -42,6 +46,14 @@
   "item.cratedelight.blue_egg_crate": "Ящик с голубыми яйцами",
   "item.cratedelight.pumpkin_slice_crate": "Ящик с ломтиками тыквы",
   "item.cratedelight.bread_bag": "Мешок с хлебом",
+
+  "item.cratedelight.pufferfish_crate": "Ящик с иглобрюхом",
+  "item.cratedelight.tropical_fish_crate": "Ящик с тропической рыбой",
+  "item.cratedelight.leaf_litter_bag": "Мешок с сухими листьями",
+  "item.cratedelight.wheat_seeds_bag": "Мешок с семенами пшеницы",
+  "item.cratedelight.pumpkin_seeds_bag": "Мешок с семенами тыквы",
+  "item.cratedelight.melon_seeds_bag": "Мешок с семенами арбуза",
+  "item.cratedelight.beetroot_seeds_bag": "Мешок с семенами свёклы",
 
   "itemGroup.cratedelight": "Ящичные Изыски"
 }
